@@ -14,6 +14,7 @@ It is worth noting that the content after the horizontal rule will be hidden by 
 There are still some syntaxes that we don't support now.
 
 - [ ] Heading
+- [ ] Table (removed)
 - [ ] Footnote
 - [ ] Definition List
 - [ ] Emoji
