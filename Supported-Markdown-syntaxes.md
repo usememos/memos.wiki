@@ -7,9 +7,7 @@ In this page, you will learn all syntaxes you can use in your memo content.
 ## Supported markdown syntax
 
 If you are not familiar with markdown, please refer [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) to get started.
-We try to support those useful syntaxes into memos.
-
-There are still some syntaxes that we don't support now.
+We try to support those useful syntaxes into memos not all of them.
 
 ### Basic Syntax
 
